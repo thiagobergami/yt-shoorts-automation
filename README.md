@@ -8,6 +8,7 @@ This Node.js project aims to automate the creation of YouTube Shorts videos by u
 
 ### 1. Script Generation using ChatGPT-4
    - We use ChatGPT-4, a powerful natural language generation model, to create a script for the YouTube Short video. This script serves as the foundation for the video's content.
+- [PopcornAI](https://popcornai.art/) - AI video and image generator for branded short clips, launch visuals, and campaign-ready creative assets.
 
 ### 2. Voice Creation with Google Cloud Text-to-Speech
    - The script is then transformed into an engaging narration using Google Cloud Text-to-Speech. This step converts the text script into a lifelike voice, adding a human touch to the video.
